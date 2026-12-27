@@ -1,0 +1,6 @@
+files.txt
+tip-blowout.jpg
+tip-curls.jpg
+tip-dayTwo.jpg
+tip-heat.jpg
+tip-travel.jpg
